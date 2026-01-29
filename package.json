@@ -1,0 +1,24 @@
+{
+  "name": "daily-brief",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build && next export -o out",
+    "start": "next start",
+    "lint": "eslint . --ext .ts,.tsx --max-warnings 0",
+    "format": "prettier --write .",
+    "functions:serve": "firebase emulators:start --only functions"
+  },
+  "dependencies": {
+    "next": "14.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "firebase": "10.16.0"
+  },
+  "devDependencies": {
+    "eslint": "8.39.0",
+    "prettier": "2.8.8",
+    "typescript": "5.4.2"
+  }
+}
