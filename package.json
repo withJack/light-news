@@ -13,10 +13,13 @@
   "dependencies": {
     "next": "14.0.0",
     "react": "18.2.0",
-    "react-dom": "18.2.0",
-    "firebase": "10.16.0"
+    "react-dom": "18.2.0"
+    ,"firebase": "^9.22.2"
+    ,"rss-parser": "3.12.0"
   },
   "devDependencies": {
+    "@types/node": "25.1.0",
+    "@types/react": "19.2.10",
     "eslint": "8.39.0",
     "prettier": "2.8.8",
     "typescript": "5.4.2"

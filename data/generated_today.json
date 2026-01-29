@@ -1,0 +1,86 @@
+{
+  "it": {
+    "title": "IT — Top 10 events",
+    "lede": "Top 10 items aggregated from public feeds for it.",
+    "events": [
+      "Europe's next-generation weather satellite sends back first images (https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/meteosat_third_generation/Europe_s_next-generation_weather_satellite_sends_back_first_images)",
+      "Generative Music with the Muse (https://computerhistory.org/blog/generative-music-with-the-muse/)",
+      "We can't send mail farther than 500 miles (2002) (https://web.mit.edu/jemorris/humor/500-miles)",
+      "Putting Gemini to Work in Chrome (https://blog.google/products-and-platforms/products/chrome/gemini-3-auto-browse/)",
+      "Questom (YC F25) is hiring an engineer (https://www.ycombinator.com/companies/questom/jobs/UBebsyO-founding-engineer)",
+      "DECwindows Motif (https://products.vmssoftware.com/decwindowsmotif)",
+      "Maine’s ‘Lobster Lady’ who fished for nearly a century dies aged 105 (https://www.theguardian.com/us-news/2026/jan/28/maine-lobster-lady-dies-aged-105)",
+      "Render Mermaid diagrams as SVGs or ASCII art (https://github.com/lukilabs/beautiful-mermaid)",
+      "Tesla ending Models S and X production (https://www.cnbc.com/2026/01/28/tesla-ending-model-s-x-production.html)",
+      "Bf-Tree: modern read-write-optimized concurrent larger-than-memory range index (https://github.com/microsoft/bf-tree)"
+    ],
+    "sources": [
+      "https://www.esa.int/Applications/Observing_the_Earth/Meteorological_missions/meteosat_third_generation/Europe_s_next-generation_weather_satellite_sends_back_first_images",
+      "https://computerhistory.org/blog/generative-music-with-the-muse/",
+      "https://web.mit.edu/jemorris/humor/500-miles",
+      "https://blog.google/products-and-platforms/products/chrome/gemini-3-auto-browse/",
+      "https://www.ycombinator.com/companies/questom/jobs/UBebsyO-founding-engineer",
+      "https://products.vmssoftware.com/decwindowsmotif",
+      "https://www.theguardian.com/us-news/2026/jan/28/maine-lobster-lady-dies-aged-105",
+      "https://github.com/lukilabs/beautiful-mermaid",
+      "https://www.cnbc.com/2026/01/28/tesla-ending-model-s-x-production.html",
+      "https://github.com/microsoft/bf-tree"
+    ]
+  },
+  "biotech": {
+    "title": "BIOTECH — Top 10 events",
+    "lede": "Top 10 items aggregated from public feeds for biotech.",
+    "events": [
+      "The US construction industry is adopting AI tools to improve project management and support site managers and foremen; IDC says 60% of firms use some form of AI (Belle Lin/Wall Street Journal) (http://www.techmeme.com/260129/p8#a260129p8)",
+      "A look at Amazon's and Walmart's differing approaches to agentic AI shopping; Similarweb: Walmart doubled its share of AI referrals in the US to 32.5% in 2025 (Financial Times) (http://www.techmeme.com/260129/p7#a260129p7)",
+      "Security researchers warn Moltbot, previously Clawdbot, requires a specialist skillset to use safely, as data exposure risks persist even when set up correctly (Connor Jones/The Register) (http://www.techmeme.com/260129/p6#a260129p6)",
+      "A federal judge in Virginia ruled that Norfolk's use of ~200 Flock automated license plate scanners is constitutional and doesn't violate the Fourth Amendment (Cyrus Farivar/Ars Technica) (http://www.techmeme.com/260129/p5#a260129p5)",
+      "Advantest shares hit a record high after the chip equipment maker beat Q3 earnings estimates and raised its FY operating profit forecast from $2.45B to $2.97B (Momoka Yokoyama/Bloomberg) (http://www.techmeme.com/260129/p4#a260129p4)",
+      "SK Hynix surpassed Samsung in annual operating profit for the first time in 2025; SK Hynix posted a record profit of ~$33B in 2025 while Samsung posted ~$30.5B (Dylan Butts/CNBC) (http://www.techmeme.com/260129/p3#a260129p3)",
+      "New York-based Sword Health, which develops AI-powered tech for managing pain and offers remote physical therapy, agrees to acquire rival Kaia Health for $285M (Henrique Almeida/Bloomberg) (http://www.techmeme.com/260129/p2#a260129p2)",
+      "Letter: Rep. John Moolenaar, chair of the US House Select Committee on China, says Nvidia helped DeepSeek hone AI models later used by the Chinese military (Stephen Nellis/Reuters) (http://www.techmeme.com/260129/p1#a260129p1)",
+      "Job listings show that DeepSeek hopes to broaden its AI offerings with a search engine capable of supporting multiple languages and more emphasis on agents (Saritha Rai/Bloomberg) (http://www.techmeme.com/260128/p73#a260128p73)",
+      "US-based AI startup Arcee releases Trinity Large, a 400B-parameter open-weight model that it says compares to Meta's Llama 4 Maverick 400B on some benchmarks (Julie Bort/TechCrunch) (http://www.techmeme.com/260128/p72#a260128p72)"
+    ],
+    "sources": [
+      "http://www.techmeme.com/260129/p8#a260129p8",
+      "http://www.techmeme.com/260129/p7#a260129p7",
+      "http://www.techmeme.com/260129/p6#a260129p6",
+      "http://www.techmeme.com/260129/p5#a260129p5",
+      "http://www.techmeme.com/260129/p4#a260129p4",
+      "http://www.techmeme.com/260129/p3#a260129p3",
+      "http://www.techmeme.com/260129/p2#a260129p2",
+      "http://www.techmeme.com/260129/p1#a260129p1",
+      "http://www.techmeme.com/260128/p73#a260128p73",
+      "http://www.techmeme.com/260128/p72#a260128p72"
+    ]
+  },
+  "politics": {
+    "title": "POLITICS — Top 10 events",
+    "lede": "Top 10 items aggregated from public feeds for politics.",
+    "events": [
+      "Another Top Kennedy Center Official Resigns (https://www.nytimes.com/2026/01/28/us/politics/trump-kennedy-center-resignation.html)",
+      "Shooting Aftermath Leaves Homeland Security Department in Turmoil (https://www.nytimes.com/2026/01/28/us/politics/shooting-dhs-turmoil.html)",
+      "The Journey of a Group of Cuban Deportees Stuck at Guantánamo (https://www.nytimes.com/2026/01/28/us/politics/cubans-gitmo-deportations.html)",
+      "Judge Orders Release of Minnesota Refugees Targeted in ICE Crackdown (https://www.nytimes.com/2026/01/28/us/politics/minnesota-refugees-ice-crackdown.html)",
+      "The Trump administration moves to sell a landmark D.C. building that was once a Trump hotel. (https://www.nytimes.com/live/2026/01/28/us/trump-news/the-trump-administration-moves-to-sell-a-landmark-dc-building-that-was-once-a-trump-hotel)",
+      "Rubio Says Venezuela Will Submit Monthly Budget to White House (https://www.nytimes.com/2026/01/28/us/politics/rubio-hearing-venezuela.html)",
+      "America at a Boiling Point: From ICE Protests to an Attack on Rep. Omar (https://www.nytimes.com/2026/01/28/us/politics/trump-ice-protests-omar-attack.html)",
+      "Homelessness Appears to Decline, Reversing a Yearslong Trend (https://www.nytimes.com/2026/01/28/us/politics/homelessness-decline-trend.html)",
+      "Democrats Demand Unmasked Agents, New Limits to Fund D.H.S. (https://www.nytimes.com/2026/01/28/us/politics/ice-body-cam-masks-dhs-funding.html)",
+      "Judge in Minnesota Says ICE Has Violated Nearly 100 Court Orders (https://www.nytimes.com/2026/01/28/us/politics/judge-minnesota-ice-court-orders.html)"
+    ],
+    "sources": [
+      "https://www.nytimes.com/2026/01/28/us/politics/trump-kennedy-center-resignation.html",
+      "https://www.nytimes.com/2026/01/28/us/politics/shooting-dhs-turmoil.html",
+      "https://www.nytimes.com/2026/01/28/us/politics/cubans-gitmo-deportations.html",
+      "https://www.nytimes.com/2026/01/28/us/politics/minnesota-refugees-ice-crackdown.html",
+      "https://www.nytimes.com/live/2026/01/28/us/trump-news/the-trump-administration-moves-to-sell-a-landmark-dc-building-that-was-once-a-trump-hotel",
+      "https://www.nytimes.com/2026/01/28/us/politics/rubio-hearing-venezuela.html",
+      "https://www.nytimes.com/2026/01/28/us/politics/trump-ice-protests-omar-attack.html",
+      "https://www.nytimes.com/2026/01/28/us/politics/homelessness-decline-trend.html",
+      "https://www.nytimes.com/2026/01/28/us/politics/ice-body-cam-masks-dhs-funding.html",
+      "https://www.nytimes.com/2026/01/28/us/politics/judge-minnesota-ice-court-orders.html"
+    ]
+  }
+}
